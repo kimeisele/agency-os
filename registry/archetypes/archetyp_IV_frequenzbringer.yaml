@@ -1,0 +1,20 @@
+id: "IV"
+name: "Der Frequenzbringer (Lokaler & Nationaler Einzelhandel)"
+datengrundlage: |
+  Abgeleitet von Kundenportfolios von makrohaus (Früchte Maier, Reber Spezialitäten)
+  und Adwerba (SPAR ICS, Étienne Salzburg, Zuckerlwerkstatt).
+merkmale: |
+  Ein physischer Point-of-Sale (POS) ist der Kern des Geschäftsmodells.
+  Das Marketing kämpft um "Foot Traffic" (Laufkundschaft) und steht in direkter
+  Konkurrenz zum E-Commerce. Es besteht ein hoher Bedarf an lokaler digitaler
+  Sichtbarkeit und oft schnellen, kampagnengetriebenen Angeboten.
+typische_pain_points:
+  - "Massive Konkurrenz durch E-Commerce"
+  - "Mangelnde Sichtbarkeit in der lokalen Suche (near-me Anfragen)"
+  - "Fehlende kohärente Local-SEO-Strategie"
+  - "Rückgang von Laufkundschaft"
+recommended_template: "C1"
+metadata:
+  branche: "einzelhandel_retail"
+  challenge: "ecommerce_competition"
+  focus: "foot_traffic"

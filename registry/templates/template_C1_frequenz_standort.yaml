@@ -1,0 +1,44 @@
+id: "C1"
+name: "Frequenz & Standort"
+fuer_archetyp: "IV"
+pains_basis:
+  - "Direkte Konkurrenz durch E-Commerce"
+  - "Mangelnde Laufkundschaft (Foot Traffic)"
+  - "Near-Me Unsichtbarkeit"
+ziele_basis:
+  - "Steigerung der Kundenfrequenz am Point-of-Sale (POS)"
+  - "Dominante Sichtbarkeit in lokaler near-me Suche"
+  - "Aufbau lokaler Kundenbindung"
+workflow_module:
+  - modul_id: 1
+    titel: "Local SEO & GMB (Priorität 1)"
+    beschreibung: |
+      Das absolut wichtigste Modul für Einzelhandel. Google My Business Profil
+      exzellent pflegen: Korrekte Öffnungszeiten, aktuelle Produkt-Highlights,
+      professionelle Fotos vom Ladenlokal, Management von Kundenbewertungen.
+    optional: false
+    estimated_hours: 20
+    dependencies: []
+  - modul_id: 2
+    titel: "Local Content Marketing"
+    beschreibung: |
+      Inhalte für lokale Zielgruppe: Blog-Beiträge über lokale Events bei denen
+      das Geschäft präsent ist, Anleitungen die das lokale Sortiment bewerben.
+    optional: true
+    estimated_hours: 30
+    dependencies: [1]
+  - modul_id: 3
+    titel: "Lokale Social Media Kampagnen"
+    beschreibung: |
+      Social Media (Facebook, Instagram) für lokale Angebote, Aktionen und Events
+      im Geschäft. Organisation von lokalen Events im Geschäft für Offline-Anreiz.
+    optional: true
+    estimated_hours: 40
+    dependencies: [1]
+typische_kpis:
+  - "GMB-Interaktionen (Klicks auf Route, Anrufe)"
+  - "Organischer Traffic (lokal)"
+  - "Erwähnungen lokaler Angebote"
+  - "Foot Traffic Steigerung"
+metadata:
+  critical_success_factor: "GMB Optimierung"

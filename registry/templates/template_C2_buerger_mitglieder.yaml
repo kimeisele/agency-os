@@ -1,0 +1,48 @@
+id: "C2"
+name: "Bürger & Mitglieder"
+fuer_archetyp: "V"
+pains_basis:
+  - "Bürger fühlen sich nicht informiert oder erreicht"
+  - "Veraltete digitale Infrastruktur"
+  - "Akuter Fachkräftemangel in der Verwaltung"
+  - "Mitgliederschwund und Mangel an Ehrenamtlichen (Vereine)"
+ziele_basis:
+  - "Verbesserung der Bürger-Information"
+  - "Bereitstellung digitaler Services (E-Government)"
+  - "Positives Standortmarketing"
+  - "Gewinnung von Mitgliedern/Ehrenamtlichen"
+workflow_module:
+  - modul_id: 1
+    titel: "Website Relaunch (Bürgerservice-Portal oder Vereinsseite)"
+    beschreibung: |
+      Kommune: Zentrales Service-Portal. Klare Navigation, technische Barrierefreiheit
+      (EU-Richtlinie 2102), E-Government-Dienste (OZG).
+      Verein: Moderne Website mit klarer Information über Engagement-Möglichkeiten.
+    optional: false
+    estimated_hours: 80
+    dependencies: []
+  - modul_id: 2
+    titel: "Standortmarketing-Kampagne (Kommune) / Social Media Strategie (Verein)"
+    beschreibung: |
+      Kommune: Kampagne zur Positionierung (Lebensqualität, Wirtschaftsstandort).
+      Verein: Social Media für Mitgliedergewinnung, klare Ziele (Mitglieder? Spenden?).
+    optional: false
+    estimated_hours: 50
+    dependencies: [1]
+  - modul_id: 3
+    titel: "Social Recruiting (Verwaltung) / Content-Plan (Verein)"
+    beschreibung: |
+      Kommune: Social Media (auch TikTok, LinkedIn) für Fachkräfte/Auszubildende.
+      Verein: Redaktionsplan mit "Show, don't tell", Mitglieder als Botschafter,
+      regelmäßige Aufrufe.
+    optional: true
+    estimated_hours: 60
+    dependencies: [1, 2]
+typische_kpis:
+  - "Nutzung E-Government-Services (Kommune)"
+  - "Anzahl Bewerbungen (Verwaltung)"
+  - "Anzahl Neumitglieder (Verein)"
+  - "Engagement-Rate (Social Media)"
+metadata:
+  varianten: ["kommune", "verein"]
+  critical_success_factor: "Zielgruppen-spezifische Ansprache"

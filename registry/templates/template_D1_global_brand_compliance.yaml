@@ -1,0 +1,53 @@
+id: "D1"
+name: "Global Brand Compliance"
+fuer_archetyp: "VI"
+pains_basis:
+  - "Lokale Agenturen verstehen globale CD-Vorgaben nicht"
+  - "Produktionsqualität von Werbemitteln mangelhaft"
+  - "Agentur kann nicht mit internationalen Prozessen umgehen"
+ziele_basis:
+  - "Fehlerfreier, CD-konformer Rollout globaler Kampagnen"
+  - "High-End-Produktion von Werbemitteln"
+  - "Skalierbarkeit für internationale Rollouts"
+workflow_module:
+  - modul_id: 1
+    titel: "Onboarding & Brand Compliance"
+    beschreibung: |
+      Tiefgreifende Einarbeitung in Corporate Design, Brand Guidelines und
+      Tone of Voice-Vorgaben des globalen Kunden.
+    optional: false
+    estimated_hours: 40
+    dependencies: []
+  - modul_id: 2
+    titel: "Kampagnen-Adaption (Global-to-Local)"
+    beschreibung: |
+      Übernahme globaler Master-Kampagnen (Key Visuals, Slogans) und professionelle
+      Adaption für lokalen (AT/DE) Markt. Übersetzungen, Format-Anpassungen,
+      rechtliche Prüfungen.
+    optional: false
+    estimated_hours: 60
+    dependencies: [1]
+  - modul_id: 3
+    titel: "High-End-Produktionsmanagement"
+    beschreibung: |
+      Management des gesamten Produktionsprozesses für physische Werbemittel
+      (Druck, Verpackung, Logistik). Beispiele: Red Bull Flüügelsuche Box (Holzbox),
+      MINI End of Term Kit, komplexe Mailings.
+    optional: false
+    estimated_hours: 80
+    dependencies: [1]
+  - modul_id: 4
+    titel: "Reporting & Abstimmung"
+    beschreibung: |
+      Engmaschiges, proaktives Projektmanagement und Reporting (oft englisch)
+      an internationale Zentrale oder nationales Marketing-HQ.
+    optional: false
+    estimated_hours: 20
+    dependencies: [1, 2, 3]
+typische_kpis:
+  - "Einhaltung von Deadlines"
+  - "0-Fehler-Rate (Produktion)"
+  - "Einhaltung der Brand Guidelines"
+  - "Client Satisfaction Score"
+metadata:
+  critical_success_factor: "Brand Compliance & Fehlerfreiheit"

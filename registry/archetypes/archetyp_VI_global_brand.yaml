@@ -1,0 +1,21 @@
+id: "VI"
+name: "Die Global Brand (Internationale Konzerne mit lokalem Bedarf)"
+datengrundlage: |
+  Exklusiv definiert durch das Portfolio von Adwerba: Red Bull, BMW, MINI, Miele,
+  American Express, Nespresso.
+merkmale: |
+  Die Marketing-Hauptstrategie wird global oder national vorgegeben. Es existieren
+  lokale Marketingbudgets für die Adaption und Umsetzung. Extrem hohe, unnachgiebige
+  Anforderungen an die Einhaltung des Corporate Designs (CD) und der Brand-Compliance.
+  Der Fokus liegt auf dem fehlerfreien Rollout von Kampagnen und der High-End-Produktion
+  von Werbemitteln.
+typische_pain_points:
+  - "Auswahl einer lokalen Agentur, die globale CD-Vorgaben versteht"
+  - "Präzise Umsetzung und Brand-Compliance sicherstellen"
+  - "Skalierbarkeit für internationale Kampagnen-Rollouts"
+  - "Fehlerfreie High-End-Produktion von Werbemitteln"
+recommended_template: "D1"
+metadata:
+  branche: "global_brands"
+  size: "enterprise"
+  focus: "brand_compliance"

@@ -1,0 +1,21 @@
+id: "II"
+name: "Der Erlebnis-Anbieter (Tourismus, Hotellerie & Gastronomie)"
+datengrundlage: |
+  Stark vertreten in der EuRegio, validiert durch Kunden von makrohaus (Hotel Seeblick),
+  atimedia (Villa Sudrow Apartments, Berggasthof Neureuth), Adwerba (Gut Brandlhof,
+  Salzburger Seenland) und oha.digital (Die Weisse).
+merkmale: |
+  Ein hochgradig wettbewerbsintensiver Markt, der stark saisonabhängig ist.
+  Das Produkt ist ein immaterielles "Erlebnis", dessen Vermarktung extrem von
+  hochwertiger visueller Darstellung (Fotos, Videos) und Reputation (Bewertungen) abhängt.
+  Der Buchungsprozess (Booking Engine) ist ein kritischer Erfolgsfaktor.
+typische_pain_points:
+  - "Starke Abhängigkeit von externen Buchungsplattformen (OTAs) und deren Provisionen"
+  - "Notwendigkeit, sich durch klaren USP zu differenzieren"
+  - "Overtourism und sensible Kommunikationsstrategie erforderlich"
+  - "Hohe Saisonalität"
+recommended_template: "A2"
+metadata:
+  branche: "tourismus_hotellerie_gastro"
+  challenge: "differentiation"
+  focus: "direktbuchung"

@@ -1,0 +1,57 @@
+id: "A1"
+name: "Lokale Dominanz"
+fuer_archetyp: "I"
+pains_basis:
+  - "Akuter Zeitmangel"
+  - "Limitierte Budgets"
+  - "Marketing-Ahnungslosigkeit"
+  - "Website veraltet oder nicht-existent"
+  - "Fachkräftemangel (größter Schmerz)"
+ziele_basis:
+  - "Nachhaltige Kundenakquise"
+  - "Mitarbeitergewinnung (Recruiting)"
+workflow_module:
+  - modul_id: 1
+    titel: "Fundament (Corporate Design)"
+    beschreibung: |
+      Erstellung eines professionellen, einheitlichen visuellen Erscheinungsbilds
+      (Logo, Farben, Schriftarten, Geschäftsausstattung). Essenziell für Vertrauen
+      und Wiedererkennungswert.
+    optional: true
+    estimated_hours: 40
+    dependencies: []
+  - modul_id: 2
+    titel: "Website Relaunch (Fokus: Vertrauen & Portfolio)"
+    beschreibung: |
+      Erstellung einer modernen, klaren und responsiven Website. Struktur: Startseite (USP),
+      Über Uns (Team), Leistungen, Referenzen/Projekte (visuell), Kontakt (CTA).
+      DSGVO-konform und barrierefrei.
+    optional: false
+    estimated_hours: 60
+    dependencies: [1]
+  - modul_id: 3
+    titel: "Lokale Sichtbarkeit (Local SEO)"
+    beschreibung: |
+      Erstellung und Optimierung des Google My Business (GMB) Profils. Vollständige Pflege:
+      Adresse, Telefon, Öffnungszeiten, Dienstleistungen, Fotos. Konsistente NAP-Daten
+      in lokalen Verzeichnissen.
+    optional: false
+    estimated_hours: 20
+    dependencies: [2]
+  - modul_id: 4
+    titel: "Social Recruiting Kampagne (Kritisches Upsell)"
+    beschreibung: |
+      Dedizierte Karriere-Landingpage, authentischer Video-Content (Einblicke in Betrieb),
+      zielgerichtete Meta Ads (Facebook/Instagram) um passive Kandidaten zu erreichen.
+      Fallstudie: 450€ Budget = 29 qualifizierte Bewerbungen.
+    optional: true
+    estimated_hours: 80
+    dependencies: [2]
+typische_kpis:
+  - "Website-Traffic (lokal)"
+  - "Anrufe über GMB"
+  - "Conversion-Rate (Kontakt)"
+  - "Anzahl Bewerbungen"
+metadata:
+  priority_module: 4
+  critical_success_factor: "Social Recruiting für Fachkräftemangel"

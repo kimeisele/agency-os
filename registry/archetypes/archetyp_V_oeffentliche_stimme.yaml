@@ -1,0 +1,21 @@
+id: "V"
+name: "Die Öffentliche Stimme (Kommunen, Verbände, Kultur & NGOs)"
+datengrundlage: |
+  Validiert durch Kunden wie European Forum Alpbach (oha.digital), Kunstakademie
+  Reichenhall (schoko-seite), Verein Freunde des historischen Lokschuppens und
+  CSU Oberpframmern (atimedia).
+merkmale: |
+  Die Zielgruppe sind "Bürger" oder "Mitglieder", nicht "Kunden". Die Organisationen
+  sind oft Non-Profit. Marketingziele sind Information, Bürger-Engagement,
+  Mitgliedergewinnung, Spendenakquise oder Standortmarketing. Die Stakeholder-Struktur
+  ist oft komplex (Politik, Verwaltung, Mitglieder).
+typische_pain_points:
+  - "Wichtige Informationen erreichen die Bürger oder Mitglieder nicht"
+  - "Veraltete Web-Auftritte genügen nicht den modernen Anforderungen"
+  - "Mitgliederschwund und schwierige Gewinnung von Ehrenamtlichen (Vereine)"
+  - "Fachkräftemangel in der Verwaltung (Kommunen)"
+recommended_template: "C2"
+metadata:
+  branche: "public_ngo"
+  audience: "citizens_members"
+  focus: "information_engagement"
