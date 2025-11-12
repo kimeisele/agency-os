@@ -1,0 +1,10 @@
+# Core Dependencies (Stdlib + pyyaml for preset_loader)
+pyyaml>=6.0
+
+# CLI
+click>=8.1.0
+
+# Optional: For extended functionality
+# pillow>=10.0.0  # For image processing (Extensions)
+# markdown>=3.4.0  # For content generation (Template B1)
+# fpdf2>=2.7.0  # For PDF generation (Template B1)

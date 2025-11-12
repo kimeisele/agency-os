@@ -1,0 +1,56 @@
+id: "A2"
+name: "Direktbuchung & Erlebnis"
+fuer_archetyp: "II"
+pains_basis:
+  - "Hohe Provisionszahlungen durch OTA-Abhängigkeit"
+  - "Starke Saisonalität"
+  - "Lokaler Unmut durch Overtourism"
+  - "Unklare Positionierung im Wettbewerb"
+ziele_basis:
+  - "Steigerung der provisionsfreien Direktbuchungen"
+  - "Klare Definition und Kommunikation des USP"
+  - "Positive Positionierung durch Nachhaltigkeit"
+  - "Mobile-Optimierung für Bucher"
+workflow_module:
+  - modul_id: 1
+    titel: "Strategie-Workshop"
+    beschreibung: |
+      Definition des USP (Was macht das Hotel einzigartig?) und der Brand Identity.
+      Entwicklung einer Kommunikationsstrategie zur Nachhaltigkeit (regionale Zutaten,
+      Energieeffizienz). Begegnet proaktiv der Overtourism-Kritik.
+    optional: false
+    estimated_hours: 16
+    dependencies: []
+  - modul_id: 2
+    titel: "Website Relaunch (Fokus: Booking Engine)"
+    beschreibung: |
+      Hoch-emotionales, visuelles Design (große Bilder, Videos), vertrauensbildend.
+      Absolute Priorität: Nahtlose, schnelle, mobile-optimierte Buchungs-Engine
+      direkt integriert. Buchungsprozess so einfach, dass keine Absprünge zu OTAs.
+    optional: false
+    estimated_hours: 100
+    dependencies: [1]
+  - modul_id: 3
+    titel: "Content-Produktion (Foto/Video)"
+    beschreibung: |
+      Professionelles Foto- und Videomaterial, das das "Erlebnis" (Zimmer, Kulinarik,
+      Umgebung, Personal) authentisch transportiert.
+    optional: false
+    estimated_hours: 40
+    dependencies: [1]
+  - modul_id: 4
+    titel: "Social Media Kampagnen (Saisonal)"
+    beschreibung: |
+      Kontinuierliche Bespielung von Instagram, Facebook, ggf. TikTok. Taktiken:
+      User-Generated Content (UGC), Influencer-Kooperationen, saisonale Kampagnen
+      (z.B. "Week of Wellness").
+    optional: true
+    estimated_hours: 60
+    dependencies: [2, 3]
+typische_kpis:
+  - "Direktbuchungsrate (%)"
+  - "Social Media Engagement"
+  - "Website-Conversion-Rate (Buchung)"
+  - "Reduktion OTA-Provisionen"
+metadata:
+  critical_success_factor: "Booking Engine Performance"

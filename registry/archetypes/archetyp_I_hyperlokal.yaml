@@ -1,0 +1,21 @@
+id: "I"
+name: "Der Hyper-Lokale (Handwerk, Lokale Dienstleister & KMU)"
+datengrundlage: |
+  Primär abgeleitet aus dem Portfolio von atimedia (z.B. Spenglerfuchs, Schreinerei Riedhofer,
+  Haustechnik Körner) und dem impliziten Kundenstamm von GS Werbung.
+  Auch Concorde Media zielt auf diesen Sektor.
+merkmale: |
+  Inhabergeführte Betriebe (1-50 Mitarbeiter), stark lokal oder regional verwurzelt.
+  Marketing wird oft reaktiv oder "nebenbei" durch die Geschäftsführung betrieben.
+  Die Budgets sind gering bis mittel, der Fokus liegt auf konkreter, lokaler Auffindbarkeit
+  und der Stärkung der Reputation.
+typische_pain_points:
+  - "Akuter Mangel an Zeit für Marketing"
+  - "Limitierte Budgets"
+  - "Mangel an digitaler Sichtbarkeit"
+  - "Akuter Fachkräftemangel und Schwierigkeit, Auszubildende zu finden"
+recommended_template: "A1"
+metadata:
+  mitarbeiter_range: "1-50"
+  budget_range: "gering-mittel"
+  focus: "lokal"

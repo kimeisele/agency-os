@@ -1,0 +1,54 @@
+id: "B1"
+name: "B2B Lead-Maschine"
+fuer_archetyp: "III"
+pains_basis:
+  - "Vertrieb erhält zu wenige oder unqualifizierte Leads"
+  - "Sales-Zyklen sind lang und erklärungsbedürftig"
+  - "Marketing wird als reines Broschüren-Erstellen missverstanden"
+ziele_basis:
+  - "Systematische Generierung von Sales Qualified Leads (SQLs)"
+  - "Aufbau von Thought Leadership (Vordenkerrolle)"
+  - "Aufbau von Vertrauen und Demonstration von Fachwissen"
+workflow_module:
+  - modul_id: 1
+    titel: "Content-Strategie (Inbound)"
+    beschreibung: |
+      Definition von Kern-Themen (Themen-Cluster), in denen das Unternehmen als
+      Experte auftreten will. Analyse der Pain Points der Kunden des Kunden.
+    optional: false
+    estimated_hours: 24
+    dependencies: []
+  - modul_id: 2
+    titel: "Website-Struktur (Fokus: Lead Generation)"
+    beschreibung: |
+      Website als "Lead-Maschine" konzipieren. Klare Navigation nach Problemlösungen.
+      Jede Seite braucht klaren Call-to-Action (CTA). Essentielle Sektionen:
+      Blog (Expertise) und Ressourcen-Hub für Lead Magnets.
+    optional: false
+    estimated_hours: 80
+    dependencies: [1]
+  - modul_id: 3
+    titel: "Content-Erstellung (Lead Magnets)"
+    beschreibung: |
+      Top-Funnel: Blog-Beiträge, SEO-Optimierung. Mid-Funnel (Lead-Gen):
+      Gated Content - Whitepaper (Branchentrends), Case Studies (Erfolgsgeschichten),
+      Webinare. Inhalt nur gegen E-Mail-Adresse.
+    optional: false
+    estimated_hours: 120
+    dependencies: [1, 2]
+  - modul_id: 4
+    titel: "Account-Based Marketing (ABM) (Optional)"
+    beschreibung: |
+      Für High-Value-Kunden. Definierte "Target Accounts" (Wunsch-Unternehmen)
+      gezielt über LinkedIn mit personalisierten Inhalten (personalisierte Case Studies)
+      ansprechen. Nicht breit streuen, sondern fokussiert.
+    optional: true
+    estimated_hours: 60
+    dependencies: [2, 3]
+typische_kpis:
+  - "Anzahl MQLs/SQLs"
+  - "Download-Rate (Lead Magnets)"
+  - "Cost-per-Lead (CPL)"
+  - "Lead-to-Customer Conversion Rate"
+metadata:
+  critical_success_factor: "Lead Magnet Qualität"

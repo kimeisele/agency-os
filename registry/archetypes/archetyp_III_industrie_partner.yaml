@@ -1,0 +1,21 @@
+id: "III"
+name: "Der Industrie-Partner (Internationales B2B, Hersteller & Logistik)"
+datengrundlage: |
+  Fast ausschließlich von größeren Agenturen bedient: Adwerba (SKIDATA, Lenzing AG,
+  Quehenberger Logistics), schoko-seite (Transportbeton Traunstein) und
+  oha.digital (W&M Holding).
+merkmale: |
+  Klarer B2B-Fokus. Die Zielgruppe besteht aus Fachentscheidern (Ingenieure, Einkäufer,
+  Projektleiter). Lange Verkaufszyklen (long sales cycles). Marketing dient nicht dem
+  Impulskauf, sondern dem Aufbau von Expertise und Vertrauen. Lead-Generierung ist
+  das primäre Ziel.
+typische_pain_points:
+  - "Mangel an qualifizierten Leads für das Vertriebsteam"
+  - "Notwendigkeit, komplexe technische Produkte verständlich zu erklären"
+  - "Fehlende Thought Leadership und Expertenpositionierung"
+  - "Lange Sales-Zyklen"
+recommended_template: "B1"
+metadata:
+  branche: "b2b_industrie"
+  sales_cycle: "lang"
+  focus: "lead_generation"
